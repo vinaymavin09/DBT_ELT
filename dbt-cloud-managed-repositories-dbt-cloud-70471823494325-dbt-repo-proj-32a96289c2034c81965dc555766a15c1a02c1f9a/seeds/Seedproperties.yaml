@@ -1,0 +1,13 @@
+version: 2
+
+seeds:
+  - name: Country_codes
+    config:
+      column_types:
+        country_code: varchar(2)
+        country_name: varchar(32)
+    columns:
+      - name: country_code
+        description: "Country code"
+      - name: country_name
+        description: "Country name"

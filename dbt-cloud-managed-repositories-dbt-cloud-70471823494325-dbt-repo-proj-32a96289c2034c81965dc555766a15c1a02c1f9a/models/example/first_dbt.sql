@@ -1,0 +1,1 @@
+select 1 as col, current_database() as db_name

@@ -1,0 +1,1 @@
+SELECT * FROM {{ ref('day2_views_ex') }}
